@@ -1,3 +1,3 @@
 # Movtektest
 Movetek test project
-Author - Hemant Bhatt
+By - Hemant Bhatt
